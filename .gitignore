@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+data/
+.ivy2/
+.spark/
+derby.log
+metastore_db/
+.env
+jars/
+*.jar
+data/
